@@ -1,75 +1,36 @@
-# 🚀 OpportunityRadar AI – Team InnovHer
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## 📌 Project Overview
+## Getting Started
 
-OpportunityRadar AI is an AI-powered career intelligence
-platform designed to help students discover relevant career
-opportunities and make informed career decisions.
+First, run the development server:
 
-Developed by Team InnovHer for the DevArena 2026 Hackathon,
-the platform aims to bridge the gap between students'
-skills and available career opportunities.
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-## ✨ Features
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-- Personalized opportunity recommendations
-- Internship and job discovery
-- Hackathon and scholarship discovery
-- AI-powered resume analysis
-- Skill gap identification
-- Career success probability estimation
-- Personalized career roadmaps
-- Cover letter generation
-- Opportunity alerts
-- AI career assistance
-- Interactive dashboard
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## 🛠️ Technologies Used
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-- Next.js
-- TypeScript
-- Tailwind CSS
-- Supabase
-- Framer Motion
-- shadcn/ui
-- Recharts
-- Lucide Icons
+## Learn More
 
-## 🌐 Live Demo
+To learn more about Next.js, take a look at the following resources:
 
-https://opportunityrader.lovable.app
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## 👩‍💻 Team InnovHer
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-| Name | Role |
-|---|---|
-| Sahithya Macha | Team Lead |
-| Srilaxmi Kamaji | Team Member |
-| Kirthi Bhure | Team Member |
-| Chevireddy Deva Varshitha | Team Member |
+## Deploy on Vercel
 
-## 🏆 Hackathon
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-- Event: DevArena 2026
-- Team: InnovHer
-- Project: OpportunityRadar AI
-- Developed: April 2026
-
-## 🎯 Project Objective
-
-To empower students with intelligent career guidance,
-personalized recommendations and skill development
-insights through a unified AI-powered platform.
-
-## 🔮 Future Scope
-
-- Real-time opportunity tracking
-- Advanced AI career mentoring
-- Automated application assistance
-- Integration with job portals
-- Mobile application development
-
-## ❤️ Acknowledgements
-
-Developed collaboratively by Team InnovHer as part of
-the DevArena 2026 Hackathon.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
